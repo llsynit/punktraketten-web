@@ -71,7 +71,7 @@ export class ContentLocationComponent implements OnInit {
         const currentUrl = this.router.url.split('?')[0].split('#')[0];
 
         if (currentUrl !== url) {
-          this.router.navigateByUrl(url);
+          this.router.navigateByUrl(url, { replaceUrl: true });
         }
       });
 
